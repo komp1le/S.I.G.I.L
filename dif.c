@@ -4,6 +4,9 @@
 #include <string.h>
 
 
+// SIGIL - Somewhat Intelligent General-purpose Interface Layer
+
+
 // uses a pointer to a string
 char* normalise(char str[]) {
 	// malloc reserves memory by quantity
@@ -68,7 +71,8 @@ char *rank(char phrase[], char *cmds[], size_t n_cmds) {
 int main() {
 
 	char *cmds[] = {"power off", "on", "power on", "boot", "reboot"};
-	char str[100] = "power down";
+	char str[100] = "off";
+
 
 	char *winner = rank(normalise(str), cmds, 5);
 	
